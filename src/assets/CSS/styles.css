@@ -90,33 +90,62 @@ h1 {
 
 h2 {
   font-size: 2em;
-  margin: 20px 0;
+  margin: 10px 0;
   color: #6200ea; /* Heading color */
-}
-
-/* About Section Styles */
-.about-content {
-  text-align: center;
-}
-
-.about-content p {
-  text-align: justify;
-  margin: 15px 0;
-  line-height: 1.8; /* Increased line height for readability */
 }
 
 /* Projects Section Styles */
 #projects {
-  text-align: center;
+  text-align: left; /* Left text in the projects section */
 }
 
 .project-list {
-  list-style: none; /* Remove bullet points */
+  display: flex; /* Make the list a flex container */
+  flex-direction: column; /* Align items vertically */
+  align-items: left; /* Left items horizontally */
   padding: 0; /* Remove default padding */
+  list-style: none; /* Remove default bullet points */
 }
 
 .project-list li {
-  margin: 10px 0; /* Space between project items */
+  list-style-position: inside; /* Optional: bullets inside the list */
+  margin: 5px 0; /* Space between project items */
+}
+
+/* About Section Styles */
+#about {
+  text-align: left; /* Left text in the about section */
+}
+
+.about-list {
+  display: flex; /* Make the list a flex container */
+  flex-direction: column; /* Align items vertically */
+  align-items: left; /* Left items horizontally */
+  padding: 0; /* Remove default padding */
+  list-style: none; /* Remove default bullet points */
+}
+
+.about-list li {
+  list-style-position: inside; /* Optional: bullets inside the list */
+  margin: 5px 0; /* Space between about items */
+}
+
+/* Contact Section Styles */
+#contact {
+  text-align: left; /* Left text in the contact section */
+}
+
+.contact-list {
+  display: flex; /* Make the list a flex container */
+  flex-direction: column; /* Align items vertically */
+  align-items: left; /* Left items horizontally */
+  padding: 0; /* Remove default padding */
+  list-style: none; /* Remove default bullet points */
+}
+
+.contact-list li {
+  list-style-position: inside; /* Optional: bullets inside the list */
+  margin: 5px 0; /* Space between contact items */
 }
 
 /* Footer Styles */
@@ -136,7 +165,7 @@ a {
 }
 
 a:hover {
-  color: #6200ea;
+  color: #dc246b;
 }
 
 /* Responsive Adjustments */
