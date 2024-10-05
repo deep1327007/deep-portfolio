@@ -9,7 +9,7 @@ body, h1, h2, h3, p, ul {
 }
 
 body {
-  font-family: 'Arial', sans-serif;
+  font-family: 'Roboto', sans-serif;
   line-height: 1.6;
   background-color: #121212; /* Dark background for contrast */
   color: #f0f0f0; /* Light text color */
@@ -100,13 +100,14 @@ h2 {
 }
 
 .about-content p {
+  text-align: justify;
   margin: 15px 0;
   line-height: 1.8; /* Increased line height for readability */
 }
 
 /* Projects Section Styles */
 #projects {
-  text-align: left;
+  text-align: center;
 }
 
 .project-list {
@@ -120,7 +121,7 @@ h2 {
 
 /* Footer Styles */
 footer {
-  text-align: justify;
+  text-align: center;
   padding: 15px;
   background-color: #1e1e1e;
   color: #f0f0f0;
@@ -132,6 +133,10 @@ footer {
 a {
   text-decoration: none;
   color: inherit;
+}
+
+a:hover {
+  color: #6200ea;
 }
 
 /* Responsive Adjustments */

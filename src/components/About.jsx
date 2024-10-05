@@ -6,9 +6,9 @@ const About = () => {
         <section id="about" className="section-content">
             <h2>About Me</h2>
             <div className="about-content">
-                <p>I am a passionate Computer Science student with a deep interest in Frontend Development and UI/UX Design. I possess a good foundation in HTML, CSS, JavaScript, and various frameworks like Bootstrap and React.</p>
-                <p>My journey began during my diploma in Computer Engineering when I led a team in developing an online vehicle rental website, an experience that ignited my enthusiasm for web development. Currently, I am expanding my skills with the MERN stack and exploring the realms of Python.</p>
-                <p>Driven by the desire to create seamless user experiences, I am dedicated to crafting elegant and functional web solutions. Constantly learning and evolving, I aim to contribute innovative ideas and solutions to the ever-evolving tech landscape.</p>
+            <p>I am a passionate web developer currently pursuing a Bachelor of Science in Computer Science at the University of Regina. With a solid foundation in both web development and computer engineering, I have honed my skills in designing, implementing, and testing dynamic web applications. My expertise lies in building responsive, interactive web interfaces using modern technologies, particularly the MERN stack (MongoDB, Express.js, React, Node.js).</p>    
+            <p>Throughout my academic journey, I have engaged in various projects that reflect my commitment to practical learning. From developing a vehicle rental website to creating a dynamic weather application utilizing real-time APIs, I thrive on transforming ideas into functional solutions. My recent internship experiences further enriched my knowledge and allowed me to contribute to real-world projects, enhancing my frontend development skills.</p>
+            <p>I pride myself on my strong self-learning abilities and organizational skills, enabling me to manage multiple tools and technologies effectively. I believe in the power of collaborative problem-solving and continuously seek opportunities to expand my knowledge and expertise. As I embark on my professional journey, I am excited to connect with like-minded individuals and contribute to innovative projects that make a difference.</p>
             </div>
         </section>
     );
