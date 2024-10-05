@@ -96,56 +96,65 @@ h2 {
 
 /* Projects Section Styles */
 #projects {
-  text-align: left; /* Left text in the projects section */
+  text-align: center; /* Center text in the projects section */
 }
 
 .project-list {
   display: flex; /* Make the list a flex container */
   flex-direction: column; /* Align items vertically */
-  align-items: left; /* Left items horizontally */
+  align-items: center; /* Center items horizontally */
   padding: 0; /* Remove default padding */
   list-style: none; /* Remove default bullet points */
 }
 
 .project-list li {
   list-style-position: inside; /* Optional: bullets inside the list */
-  margin: 5px 0; /* Space between project items */
+  margin: 10px 0; /* Space between project items */
 }
 
 /* About Section Styles */
 #about {
-  text-align: left; /* Left text in the about section */
+  text-align: center; /* Center text in the about section */
 }
 
-.about-list {
-  display: flex; /* Make the list a flex container */
-  flex-direction: column; /* Align items vertically */
-  align-items: left; /* Left items horizontally */
-  padding: 0; /* Remove default padding */
-  list-style: none; /* Remove default bullet points */
+.about-content {
+  max-width: 800px; /* Limit width for better readability */
+  margin: 0 auto; /* Center the content */
+  padding: 10px; /* Add padding around the content */
 }
 
-.about-list li {
-  list-style-position: inside; /* Optional: bullets inside the list */
-  margin: 5px 0; /* Space between about items */
+.about-content p {
+  text-align: justify; /* Justify text for a clean look */
+  margin: 15px 0; /* Space between paragraphs */
+  line-height: 1.8; /* Increased line height for readability */
+  color: #f0f0f0; /* Ensure good contrast with the background */
 }
+
+/* Optional: Background and Padding for the About Section */
+#about {
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent background */
+  padding: 40px 20px; /* Padding around the section */
+  border-radius: 10px; /* Rounded corners */
+  backdrop-filter: blur(10px); /* Frosted glass effect */
+}
+
 
 /* Contact Section Styles */
 #contact {
-  text-align: left; /* Left text in the contact section */
+  text-align: center; /* Center text in the contact section */
 }
 
 .contact-list {
   display: flex; /* Make the list a flex container */
   flex-direction: column; /* Align items vertically */
-  align-items: left; /* Left items horizontally */
+  align-items: center; /* Center items horizontally */
   padding: 0; /* Remove default padding */
   list-style: none; /* Remove default bullet points */
 }
 
 .contact-list li {
   list-style-position: inside; /* Optional: bullets inside the list */
-  margin: 5px 0; /* Space between contact items */
+  margin: 10px 0; /* Space between contact items */
 }
 
 /* Footer Styles */

@@ -20,8 +20,8 @@ const App = () => {
                 </div>
             </section>
             <Hero />
-            <Projects />
             <About />
+            <Projects />
             <Contact />
             <Footer />
         </main>
