@@ -1,0 +1,14 @@
+{
+  "files": {
+    "main.css": "/deep-portfolio/static/css/main.3874cb63.css",
+    "main.js": "/deep-portfolio/static/js/main.3dbba13a.js",
+    "static/media/OPM_DP.JPG": "/deep-portfolio/static/media/OPM_DP.d9bcc985020f0f101847.JPG",
+    "index.html": "/deep-portfolio/index.html",
+    "main.3874cb63.css.map": "/deep-portfolio/static/css/main.3874cb63.css.map",
+    "main.3dbba13a.js.map": "/deep-portfolio/static/js/main.3dbba13a.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.3874cb63.css",
+    "static/js/main.3dbba13a.js"
+  ]
+}

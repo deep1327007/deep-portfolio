@@ -1,0 +1,155 @@
+/* Global Styles */
+* {
+  box-sizing: border-box;
+}
+
+body, h1, h2, h3, p, ul {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Arial', sans-serif;
+  line-height: 1.6;
+  background-color: #121212; /* Dark background for contrast */
+  color: #f0f0f0; /* Light text color */
+}
+
+/* Header Styles */
+header {
+  background-color: #1e1e1e; /* Slightly lighter dark background */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  width: 1160px;
+  position: fixed; /* Fixed header for easy navigation */
+  top: 0;
+  z-index: 1000; /* Ensure it stays above other content */
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;  /* Center navigation items */
+  padding: 15px 0;
+}
+
+nav ul li {
+  margin: 0 20px; /* Space between nav items */
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #f0f0f0;
+  padding: 10px 15px;
+  border-radius: 25px;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+nav ul li a:hover {
+  background-color: #6200ea; /* Vibrant purple on hover */
+  color: #fff; /* White text on hover */
+}
+
+/* Main Content Styles */
+main {
+  padding: 80px 20px; /* Padding to accommodate fixed header */
+  max-width: 1200px;
+  margin: 0 auto; /* Center main content */
+}
+
+/* Section Styles */
+section {
+  margin: 50px 0;
+  padding: 20px;
+  border-radius: 10px;
+  background: rgba(255, 255, 255, 0.1); /* Semi-transparent background */
+  backdrop-filter: blur(10px); /* Frosted glass effect */
+}
+
+.hero {
+  text-align: center;
+}
+
+#image {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%; /* Circular image */
+  border: 4px solid #6200ea; /* Border around the image */
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.5);
+}
+
+h1 {
+  font-size: 2.8em;
+  margin-bottom: 10px;
+}
+
+h2 {
+  font-size: 2em;
+  margin: 20px 0;
+  color: #6200ea; /* Heading color */
+}
+
+/* About Section Styles */
+.about-content {
+  text-align: center;
+}
+
+.about-content p {
+  margin: 15px 0;
+  line-height: 1.8; /* Increased line height for readability */
+}
+
+/* Projects Section Styles */
+#projects {
+  text-align: left;
+}
+
+.project-list {
+  list-style: none; /* Remove bullet points */
+  padding: 0; /* Remove default padding */
+}
+
+.project-list li {
+  margin: 10px 0; /* Space between project items */
+}
+
+/* Footer Styles */
+footer {
+  text-align: justify;
+  padding: 15px;
+  background-color: #1e1e1e;
+  color: #f0f0f0;
+  margin-top: 20px;
+  border-top: 2px solid #6200ea; /* Top border for distinction */
+}
+
+/* Link Styles */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  nav ul {
+      flex-direction: column; /* Stack nav items */
+      align-items: center;
+  }
+
+  .hero h1 {
+      font-size: 2.2em; /* Adjust heading size for smaller screens */
+  }
+
+  .hero h2 {
+      font-size: 1.7em; /* Adjust heading size for smaller screens */
+  }
+
+  .about-content p {
+      margin: 0 20px; /* Reduce margin on smaller screens */
+  }
+}
