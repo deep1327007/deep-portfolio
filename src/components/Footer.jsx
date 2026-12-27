@@ -1,11 +1,9 @@
-// src/components/Footer.js
-
 const Footer = () => {
-    return (
-        <footer>
-            <p>&copy; <span id="currentYear">{new Date().getFullYear()}</span> Deep Parmar</p>
-        </footer>
-    );
+  return (
+    <footer className="site-footer">
+      <p>&copy; {new Date().getFullYear()} Deep Parmar</p>
+    </footer>
+  );
 };
 
 export default Footer;
