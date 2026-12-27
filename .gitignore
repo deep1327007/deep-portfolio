@@ -1,3 +1,9 @@
-node_modules
-dist
+# Dependencies
+node_modules/
+
+# Build output
+build/
+dist/
+
+# OS files
 .DS_Store

@@ -1,10 +1,36 @@
-#My Portfolio
-Made with AI, not a single line of code is written by hands.
+# Deep Parmar — Portfolio
 
-🤖 Yes, you read that right! My portfolio is like a fine meal prepared by a robot chef—no messy kitchen, just pure algorithmic goodness.
+Personal developer portfolio built with Vite and React 19.
 
-🌟 If you see something that looks odd, don’t blame me! I promise I wasn’t trying to invent a new coding language. I just let AI have a little too much coffee!
+**Live site:** [https://deep1327007.github.io/deep-portfolio/](https://deep1327007.github.io/deep-portfolio/)
 
-🖱️ Click around, and if you find any bugs, don’t worry—those are just my portfolio’s way of trying to join the "cool kids" club.
+## Stack
 
-Enjoy the ride, and remember: I'm not lazy, I'm just maximizing my efficiency! 🚀
+- [Vite](https://vite.dev/)
+- [React 19](https://react.dev/)
+- GitHub Pages
+
+## Local development
+
+```bash
+npm install
+npm run dev
+```
+
+The dev server prints a local URL (typically `http://localhost:5173/deep-portfolio/`).
+
+## Production build
+
+```bash
+npm run build
+```
+
+Output is written to `dist/`.
+
+## Deployment
+
+```bash
+npm run deploy
+```
+
+This builds the site and publishes `dist/` to the `gh-pages` branch.
