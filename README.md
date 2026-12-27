@@ -29,8 +29,12 @@ Output is written to `dist/`.
 
 ## Deployment
 
+Pushes to `main` build the site and publish `dist/` to the `gh-pages` branch.
+
+You can also deploy locally:
+
 ```bash
 npm run deploy
 ```
 
-This builds the site and publishes `dist/` to the `gh-pages` branch.
+GitHub Pages must be enabled for this repository, with the publishing source set to the `gh-pages` branch and `/ (root)`. The repository must be public for GitHub Pages on a free GitHub plan.
