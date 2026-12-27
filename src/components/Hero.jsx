@@ -1,5 +1,4 @@
 // src/components/Hero.js
-import React from 'react';
 
 const Hero = () => {
     return (
